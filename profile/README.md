@@ -1,12 +1,10 @@
 ## Javier Gómez Jiménez
 
-> PhD Engineer at Universidad de Sevilla
-
 [![Google Scholar](https://img.shields.io/badge/Google%20Scholar-Profile-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=XvUCBMkAAAAJ)
 
-Research interests include systems and automatic control, digital twins, energy management and model predictive control for industrial manufacturing.
+I like to play with systems and automatic control, digital twins, energy management, and model predictive control for manufacturing.
 
-Some selected publications:
+A few publications:
 
 ### 2026
 
