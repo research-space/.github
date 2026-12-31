@@ -1,14 +1,10 @@
-### Javier Gómez
-
-[![Google Scholar](https://img.shields.io/badge/Google%20Scholar-Profile-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=XvUCBMkAAAAJ)
+### [Javier Gómez ↗](...)
 
 I like to play with systems and automatic control, digital twins, energy management, and model predictive control for manufacturing.
 
 A few publications:
 
-#### 2026
-
-- **An energy management system for industrial manufacturing: A hybrid approach with demand response** — _Renewable Energy_ 256, 123814, January 2026. [![DOI](https://img.shields.io/badge/DOI-10.1016%2Fj.renene.2025.123814-blue)](https://doi.org/10.1016/j.renene.2025.123814)
+2026 — **[An energy management system for industrial manufacturing: A hybrid approach with demand response](https://doi.org/10.1016/j.renene.2025.123814)**, _Renewable Energy_ 256, 123814, January 2026.
 
 #### 2025
 
